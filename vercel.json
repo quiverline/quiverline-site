@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","functions":{"api/mcp.js":{"maxDuration":30}},"rewrites":[{"destination":"/api/mcp","source":"/mcp"}]}
